@@ -694,7 +694,7 @@ function Counsellor() {
 
                     <a
 
-                        href="tel:+918697404639"
+                        href="tel:+919330701250"
 
                         className="counsellor-cta-button"
 

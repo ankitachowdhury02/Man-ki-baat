@@ -35,7 +35,7 @@ function Footer() {
           </a>
 
           <p className="footer-description">
-            Child Development &amp; Mental Health Wellness Society. We are
+            Child Development &amp; Mental Health Wellness Center. We are
             committed to supporting children, adolescents, individuals and
             families through counselling and mental wellness services.
           </p>
@@ -151,7 +151,7 @@ function Footer() {
 
           <p>
             <strong>Phone</strong>
-            <a href="tel:+918697404639">+91 8697404639</a>
+            <a href="tel:+919330701250">+91 9330701250</a>
           </p>
 
           <p>

@@ -10,7 +10,7 @@ import {
 } from "lucide-react";
 import "./Contact.css";
 
-const WHATSAPP_NUMBER = "918697404639";
+const WHATSAPP_NUMBER = "919330701250";
 
 const initialForm = {
   fullName: "",
@@ -145,7 +145,7 @@ function Contact() {
     // Build the appointment message.
     const whatsappMessage = [
       "NEW APPOINTMENT REQUEST",
-      "Man Ki Baat - Child Development & Mental Health Wellness Society",
+      "Man Ki Baat - Child Development & Mental Health Wellness Center",
       "",
       `Full Name: ${formData.fullName.trim()}`,
       `Phone Number: ${formData.phone.trim()}`,
@@ -227,7 +227,7 @@ function Contact() {
               </div>
               <div>
                 <h3>Call Us</h3>
-                <a href="tel:+918697404639">+91 86974 04639</a>
+                <a href="tel:+919330701250">+91 9330701250</a>
               </div>
             </div>
 
@@ -491,7 +491,7 @@ function Contact() {
 
       <a
         className="contact-floating-call"
-        href="tel:+918697404639"
+        href="tel:+919330701250"
         aria-label="Call Man Ki Baat"
       >
         <Phone size={22} />

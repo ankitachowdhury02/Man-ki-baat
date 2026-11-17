@@ -7,7 +7,7 @@ import photo2 from "../assets/photo2.jpg";
 
 const slides = [
   {
-    eyebrow: "CHILD DEVELOPMENT & MENTAL HEALTH WELLNESS SOCIETY",
+    eyebrow: "CHILD DEVELOPMENT & MENTAL HEALTH WELLNESS CENTER",
     title: "Man Ki Baat",
     subtitle: "by Punam Kumari",
     headline: (
@@ -146,7 +146,7 @@ function Hero() {
 
       <div className="hero-contact-buttons">
         <a
-          href="https://wa.me/918697404639"
+          href="https://wa.me/919330701250"
           target="_blank"
           rel="noreferrer"
           className="hero-whatsapp"
@@ -160,7 +160,7 @@ function Hero() {
         </a>
 
         <a
-          href="tel:+918697404639"
+          href="tel:+919330701250"
           className="hero-phone"
           aria-label="Call Man Ki Baat"
           title="Call"

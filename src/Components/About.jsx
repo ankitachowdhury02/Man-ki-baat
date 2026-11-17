@@ -84,7 +84,7 @@ function About() {
 
             <p className="about-intro">
               Punam Kumari is associated with Man Ki Baat —
-              Child Development & Mental Health Wellness Society.
+              Child Development & Mental Health Wellness Center.
               With over 18 years of counselling experience and
               over 22 years of primary school teaching experience,
               she aims to support individuals through empathy,

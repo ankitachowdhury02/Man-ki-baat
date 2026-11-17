@@ -37,7 +37,7 @@ function OurStory() {
         </h2>
 
         <p className="story-description">
-          Man Ki Baat – Child Development &amp; Mental Health Wellness Society
+          Man Ki Baat – Child Development &amp; Mental Health Wellness Center
           is dedicated to supporting children, adolescents, adults and families
           through compassionate counselling and guidance. We believe every
           individual deserves to feel heard, respected and understood.

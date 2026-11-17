@@ -11,7 +11,7 @@ import {
 import "./Header.css";
 import logo from "../../assets/logo.jpeg";
 
-function Header({ phoneNumber = "+91 8697404639" }) {
+function Header({ phoneNumber = "+91 9330701250" }) {
   const [menuOpen, setMenuOpen] = useState(false);
   const location = useLocation();
 
@@ -73,7 +73,7 @@ function Header({ phoneNumber = "+91 8697404639" }) {
             <span className="header-tagline">
               Child Development &amp; Mental Health
               <br />
-              Wellness Society
+              Wellness Center
             </span>
           </div>
         </Link>
