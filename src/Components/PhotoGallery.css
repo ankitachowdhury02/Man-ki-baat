@@ -126,6 +126,13 @@
   transition: transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
+.gallery-photo:first-child img,
+.gallery-photo img[src*="photo1"],
+.gallery-photo img[alt*="photo 1"] {
+  object-fit: contain;
+  object-position: center;
+}
+
 .gallery-photo:hover {
   transform: translateY(-4px);
   box-shadow: 0 13px 28px rgba(31, 41, 55, 0.13);
@@ -133,6 +140,12 @@
 
 .gallery-photo:hover img {
   transform: scale(1.07);
+}
+
+.gallery-photo:first-child:hover img,
+.gallery-photo:hover img[src*="photo1"],
+.gallery-photo:hover img[alt*="photo 1"] {
+  transform: none;
 }
 
 

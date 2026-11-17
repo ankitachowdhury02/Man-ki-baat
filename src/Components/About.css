@@ -61,8 +61,8 @@
   min-height: 380px;
   max-height: 520px;
   padding: 0;
-  object-fit: cover;
-  object-position: center top;
+  object-fit: contain;
+  object-position: center;
 }
 
 /* Right content */
@@ -285,8 +285,8 @@
     min-height: 230px;
     max-height: 280px;
     padding: 0;
-    object-fit: cover;
-    object-position: center top;
+    object-fit: contain;
+    object-position: center;
   }
 
   .about-eyebrow {
