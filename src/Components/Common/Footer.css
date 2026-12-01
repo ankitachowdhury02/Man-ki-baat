@@ -343,3 +343,35 @@
     gap: 12px;
   }
 }
+
+/* =========================================
+   DARK / NIGHT MODE
+   ========================================= */
+
+:root[data-theme="dark"] .site-footer {
+  background-color: #070b14;
+  border-top: 1px solid #1e293b;
+}
+
+:root[data-theme="dark"] .footer-logo {
+  border-color: #27354f;
+}
+
+:root[data-theme="dark"] .footer-directions-btn {
+  background-color: #162238;
+  color: #93b4ff;
+  border-color: #283b5e;
+}
+
+:root[data-theme="dark"] .footer-directions-btn:hover {
+  background-color: #1e2d4a;
+  color: #ffffff;
+}
+
+:root[data-theme="dark"] .footer-directions-icon {
+  color: #93b4ff;
+}
+
+:root[data-theme="dark"] .footer-bottom {
+  border-top-color: #1e293b;
+}

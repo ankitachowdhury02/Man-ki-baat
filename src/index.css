@@ -48,6 +48,31 @@
   --radius-2xl: 1.5rem;
 }
 
+/* Dark / Night Mode Tokens */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --primary-blue-light: #162238;
+  --accent-green-light: #102B24;
+
+  --light-blue: #111A2E;
+  --light-blue-surface: #131C31;
+
+  --dark-slate: #F1F5F9;
+  --dark-slate-deep: #070B14;
+
+  --secondary-gray: #94A3B8;
+  --border-color: #24324D;
+  --border-subtle: #1B273E;
+
+  --background: #0B1120;
+  --surface-alt: #111A2E;
+  --text-heading: #F8FAFC;
+  --text-body: #CBD5E1;
+
+  --shadow-card: 0 6px 24px rgba(0, 0, 0, 0.35), 0 1px 3px rgba(0, 0, 0, 0.25);
+  --shadow-soft: 0 14px 40px -8px rgba(0, 0, 0, 0.55);
+}
+
 /* Global Reset */
 *,
 *::before,
@@ -69,13 +94,14 @@ body {
   min-height: 100vh;
   margin: 0;
   padding: 0;
-  background-color: var(--white);
+  background-color: var(--background);
   color: var(--dark-slate);
   font-family: var(--font-sans);
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   overflow-x: hidden;
+  transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 #root {
@@ -164,7 +190,11 @@ button {
   border: 1px solid var(--border-color);
   border-radius: var(--radius-2xl);
   box-shadow: var(--shadow-card);
-  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease, border-color 0.3s ease;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease, border-color 0.3s ease, background-color 0.3s ease;
+}
+
+:root[data-theme="dark"] .luxe-card {
+  background-color: #131c31;
 }
 
 .luxe-card:hover {

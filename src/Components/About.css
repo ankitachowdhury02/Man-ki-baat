@@ -369,3 +369,58 @@
     font-size: 26px;
   }
 }
+
+/* =========================================
+   DARK / NIGHT MODE
+   ========================================= */
+
+:root[data-theme="dark"] .about-page {
+  --mkb-dark: #f1f5f9;
+  --mkb-gray: #94a3b8;
+  --mkb-border: #25334d;
+  background: #0b1120;
+  color: #f1f5f9;
+}
+
+:root[data-theme="dark"] .about-doctor-visual {
+  background: #131c31;
+  border-color: #25334d;
+  box-shadow: 0 14px 34px -8px rgba(0, 0, 0, 0.45);
+}
+
+:root[data-theme="dark"] .about-eyebrow,
+:root[data-theme="dark"] .about-doctor-information h1 span {
+  color: #7aa2ff;
+}
+
+:root[data-theme="dark"] .about-intro {
+  color: #cbd5e1;
+}
+
+:root[data-theme="dark"] .about-highlight-card {
+  background: #131c31;
+  border-color: #25334d;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+
+:root[data-theme="dark"] .about-highlight-card:hover {
+  border-color: #5b86ff;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.42);
+}
+
+:root[data-theme="dark"] .about-highlight-icon {
+  background: #1c2a47;
+  color: #7aa2ff;
+}
+
+:root[data-theme="dark"] .about-highlight-card h3 {
+  color: #f1f5f9;
+}
+
+:root[data-theme="dark"] .about-highlight-card p {
+  color: #94a3b8;
+}
+
+:root[data-theme="dark"] .credential-item {
+  color: #e2e8f0;
+}

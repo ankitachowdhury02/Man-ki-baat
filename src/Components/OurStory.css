@@ -166,3 +166,39 @@
     min-height: auto;
   }
 }
+
+/* =========================================
+   DARK / NIGHT MODE
+   ========================================= */
+
+:root[data-theme="dark"] .our-story-section {
+  background-color: #0d1526;
+  color: #f1f5f9;
+}
+
+:root[data-theme="dark"] .story-heading {
+  color: #f8fafc;
+}
+
+:root[data-theme="dark"] .story-description {
+  color: #cbd5e1;
+}
+
+:root[data-theme="dark"] .story-principle-card {
+  background-color: #152036;
+  border-color: #263552;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.32);
+}
+
+:root[data-theme="dark"] .story-principle-card:hover {
+  border-color: #5b86ff;
+  box-shadow: 0 14px 38px -10px rgba(0, 0, 0, 0.48);
+}
+
+:root[data-theme="dark"] .story-principle-card h3 {
+  color: #7aa2ff;
+}
+
+:root[data-theme="dark"] .story-principle-card p {
+  color: #cbd5e1;
+}

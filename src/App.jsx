@@ -1,5 +1,5 @@
 
-import React, { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
 
 import Header from "./Components/Common/Header";
@@ -36,10 +36,38 @@ function Home() {
 }
 
 function App() {
+  const [theme, setTheme] = useState(() => {
+    try {
+      const saved = localStorage.getItem("mkb-theme");
+      if (saved === "dark" || saved === "light") return saved;
+    } catch {
+      // Ignore storage access errors
+    }
+    return "light";
+  });
+
+  useEffect(() => {
+    const root = document.documentElement;
+    if (theme === "dark") {
+      root.setAttribute("data-theme", "dark");
+    } else {
+      root.removeAttribute("data-theme");
+    }
+    try {
+      localStorage.setItem("mkb-theme", theme);
+    } catch {
+      // Ignore storage access errors
+    }
+  }, [theme]);
+
+  const toggleTheme = () => {
+    setTheme((prev) => (prev === "dark" ? "light" : "dark"));
+  };
+
   return (
     <BrowserRouter>
       <ScrollToTop />
-      <Header />
+      <Header theme={theme} onToggleTheme={toggleTheme} />
 
       <Routes>
         {/* Home Page */}

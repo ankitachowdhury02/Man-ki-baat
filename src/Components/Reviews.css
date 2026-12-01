@@ -362,3 +362,36 @@
     gap: 8px;
   }
 }
+
+/* =========================================
+   DARK / NIGHT MODE
+   ========================================= */
+
+:root[data-theme="dark"] .reviews-section {
+  background: linear-gradient(180deg, #101b36 0%, #0d162c 100%);
+  border-top: 1px solid #1e2d4d;
+  border-bottom: 1px solid #1e2d4d;
+}
+
+:root[data-theme="dark"] .reviews-summary,
+:root[data-theme="dark"] .review-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(148, 163, 184, 0.2);
+}
+
+:root[data-theme="dark"] .review-card:hover {
+  background: rgba(255, 255, 255, 0.09);
+  border-color: rgba(52, 211, 153, 0.5);
+}
+
+:root[data-theme="dark"] .reviews-google-btn {
+  background-color: #1a2540;
+  color: #93b4ff;
+  border-color: #2e3f66;
+}
+
+:root[data-theme="dark"] .reviews-google-btn:hover {
+  background-color: #223052;
+  color: #ffffff;
+  border-color: #5b86ff;
+}

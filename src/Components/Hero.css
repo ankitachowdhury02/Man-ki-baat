@@ -516,3 +516,23 @@
     transform: none;
   }
 }
+
+/* Dark / Night Mode */
+:root[data-theme="dark"] .hero-slider {
+  background-color: #070b14;
+}
+
+:root[data-theme="dark"] .hero-overlay {
+  background:
+    linear-gradient(90deg,
+      rgba(7, 11, 20, 0.94) 0%,
+      rgba(7, 11, 20, 0.86) 25%,
+      rgba(7, 11, 20, 0.72) 45%,
+      rgba(7, 11, 20, 0.45) 65%,
+      rgba(7, 11, 20, 0.24) 82%,
+      rgba(7, 11, 20, 0.16) 100%),
+    linear-gradient(180deg,
+      rgba(7, 11, 20, 0.14) 0%,
+      rgba(7, 11, 20, 0.12) 55%,
+      rgba(13, 21, 38, 0.55) 100%);
+}

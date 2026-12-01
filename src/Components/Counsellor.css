@@ -2042,3 +2042,221 @@
     transition: none !important;
   }
 }
+
+/* =========================================
+   DARK / NIGHT MODE
+   ========================================= */
+
+:root[data-theme="dark"] .counsellor-page {
+  --c-dark: #f1f5f9;
+  --c-gray: #94a3b8;
+  --c-border: #25334d;
+  --c-light-blue: #182338;
+  background: #0b1120;
+  color: #f1f5f9;
+}
+
+:root[data-theme="dark"] .counsellor-hero {
+  background:
+    radial-gradient(circle at 88% 18%, rgba(32, 168, 120, 0.14), transparent 30%),
+    linear-gradient(120deg, #0b1120, #0f172a 60%, #0c1b23);
+}
+
+:root[data-theme="dark"] .counsellor-hero-content h1 span,
+:root[data-theme="dark"] .counsellor-intro-layout h2 span,
+:root[data-theme="dark"] .counsellor-approach-content h2 span,
+:root[data-theme="dark"] .counsellor-booking-intro h2 span,
+:root[data-theme="dark"] .counsellor-section-heading h2 span {
+  color: #7aa2ff;
+}
+
+:root[data-theme="dark"] .counsellor-hero-subtitle {
+  color: #cbd5e1;
+}
+
+:root[data-theme="dark"] .counsellor-experience-note {
+  color: #94a3b8;
+}
+
+:root[data-theme="dark"] .counsellor-secondary-btn {
+  color: #93b4ff;
+  background: #152036;
+  border-color: #2a3b5c;
+}
+
+:root[data-theme="dark"] .counsellor-secondary-btn:hover {
+  color: #ffffff;
+  background: #1d2c4a;
+}
+
+:root[data-theme="dark"] .counsellor-visual-inner {
+  background: #131c31;
+  border-color: rgba(122, 162, 255, 0.2);
+}
+
+:root[data-theme="dark"] .counsellor-floating-card {
+  background: #152036;
+  border-color: #263552;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+:root[data-theme="dark"] .counsellor-floating-icon {
+  background: #12332a;
+}
+
+:root[data-theme="dark"] .counsellor-page .profile-image-ring {
+  border-color: rgba(122, 162, 255, 0.25);
+  background: linear-gradient(135deg, #1e335c 0%, #152036 45%, #123b2e 100%);
+  box-shadow: 0 22px 60px rgba(0, 0, 0, 0.5);
+}
+
+:root[data-theme="dark"] .counsellor-page .profile-image-inner {
+  border-color: #162238;
+  background: #0f172a;
+}
+
+:root[data-theme="dark"] .counsellor-page .profile-orbit {
+  border-color: rgba(122, 162, 255, 0.25);
+}
+
+:root[data-theme="dark"] .counsellor-page .profile-orbit-two {
+  border-color: rgba(32, 168, 120, 0.25);
+}
+
+:root[data-theme="dark"] .counsellor-page .profile-floating-symbol {
+  background: #162238;
+  border-color: #2a3c5e;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+:root[data-theme="dark"] .counsellor-page .symbol-brain {
+  color: #7aa2ff;
+}
+
+:root[data-theme="dark"] .counsellor-page .profile-message-card {
+  background: rgba(19, 28, 49, 0.94);
+  border-color: #283958;
+  box-shadow: 0 15px 38px rgba(0, 0, 0, 0.45);
+}
+
+:root[data-theme="dark"] .counsellor-page .profile-message-copy strong {
+  color: #f1f5f9;
+}
+
+:root[data-theme="dark"] .counsellor-page .profile-message-copy span {
+  color: #94a3b8;
+}
+
+:root[data-theme="dark"] .counsellor-page .profile-message-icon.green {
+  background: rgba(32, 168, 120, 0.16);
+  color: #34d399;
+}
+
+:root[data-theme="dark"] .counsellor-page .profile-message-icon.pink {
+  background: rgba(244, 63, 94, 0.16);
+  color: #fb7185;
+}
+
+:root[data-theme="dark"] .counsellor-page .profile-message-icon.blue {
+  background: rgba(91, 134, 255, 0.18);
+  color: #7aa2ff;
+}
+
+:root[data-theme="dark"] .counsellor-page .profile-status-dot {
+  border-color: #131c31;
+}
+
+:root[data-theme="dark"] .counsellor-intro-section,
+:root[data-theme="dark"] .counsellor-approach {
+  background: #0f172a;
+}
+
+:root[data-theme="dark"] .counsellor-services-section {
+  background: radial-gradient(circle at 5% 10%, rgba(91, 134, 255, 0.08), transparent 28%), #0b1120;
+}
+
+:root[data-theme="dark"] .counsellor-service-card {
+  background: #131c31;
+  border-color: #25334d;
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.25);
+}
+
+:root[data-theme="dark"] .counsellor-service-card:hover {
+  border-color: rgba(122, 162, 255, 0.4);
+  box-shadow: 0 16px 35px rgba(0, 0, 0, 0.45);
+}
+
+:root[data-theme="dark"] .counsellor-service-icon {
+  color: #7aa2ff;
+  background: #1c2a47;
+}
+
+:root[data-theme="dark"] .counsellor-service-number {
+  color: #1f2e4a;
+}
+
+:root[data-theme="dark"] .counsellor-service-link {
+  color: #7aa2ff;
+}
+
+:root[data-theme="dark"] .counsellor-approach-visual {
+  background: linear-gradient(145deg, #131f38, #102624);
+  border-color: #253654;
+}
+
+:root[data-theme="dark"] .counsellor-approach-icon {
+  background: #16243d;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
+}
+
+:root[data-theme="dark"] .counsellor-booking-section {
+  background:
+    radial-gradient(circle at 5% 5%, rgba(91, 134, 255, 0.08), transparent 30%),
+    linear-gradient(140deg, #0b1120, #0f172a 60%, #0d1d22);
+}
+
+:root[data-theme="dark"] .counsellor-booking-benefit {
+  color: #cbd5e1;
+}
+
+:root[data-theme="dark"] .counsellor-hours-card {
+  background: #131c31;
+  border-color: #25334d;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+}
+
+:root[data-theme="dark"] .counsellor-hours-title,
+:root[data-theme="dark"] .counsellor-hours-day,
+:root[data-theme="dark"] .counsellor-hours-time,
+:root[data-theme="dark"] .counsellor-hours-contact-link {
+  color: #f1f5f9;
+}
+
+:root[data-theme="dark"] .counsellor-hours-subtitle,
+:root[data-theme="dark"] .counsellor-hours-empty,
+:root[data-theme="dark"] .counsellor-hours-footer {
+  color: #94a3b8;
+}
+
+:root[data-theme="dark"] .counsellor-hours-row {
+  border-bottom-color: #25334d;
+}
+
+:root[data-theme="dark"] .counsellor-hours-contact-link:hover {
+  color: #7aa2ff;
+}
+
+:root[data-theme="dark"] .counsellor-final-cta {
+  background: linear-gradient(115deg, #162957, #0f1d3d);
+  border-top: 1px solid #243b6b;
+}
+
+:root[data-theme="dark"] .counsellor-cta-button {
+  color: #ffffff;
+  background: #20a878;
+}
+
+:root[data-theme="dark"] .counsellor-cta-button:hover {
+  color: #ffffff;
+  background: #188e65;
+}

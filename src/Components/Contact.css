@@ -732,3 +732,56 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+/* =========================================
+   DARK / NIGHT MODE
+   ========================================= */
+
+:root[data-theme="dark"] .contact-page {
+  --contact-blue: #93b4ff;
+  --contact-cream: #0f172a;
+  --contact-dark: #f1f5f9;
+  --contact-gray: #94a3b8;
+  --contact-border: #283652;
+  background: #0b1120;
+  color: #f1f5f9;
+}
+
+:root[data-theme="dark"] .contact-info-icon {
+  background: #2a2215;
+  color: #f5b952;
+}
+
+:root[data-theme="dark"] .contact-form-card {
+  background: #131c31;
+  border-color: #25334d;
+  box-shadow: 0 14px 45px rgba(0, 0, 0, 0.38);
+}
+
+:root[data-theme="dark"] .contact-field input,
+:root[data-theme="dark"] .contact-field select,
+:root[data-theme="dark"] .contact-field textarea,
+:root[data-theme="dark"] .contact-phone-input {
+  background: #0f172a;
+  color: #f1f5f9;
+  border-color: #283652;
+}
+
+:root[data-theme="dark"] .contact-field input::placeholder,
+:root[data-theme="dark"] .contact-field textarea::placeholder {
+  color: #64748b;
+}
+
+:root[data-theme="dark"] .contact-field input:focus,
+:root[data-theme="dark"] .contact-field select:focus,
+:root[data-theme="dark"] .contact-field textarea:focus,
+:root[data-theme="dark"] .contact-phone-input:focus-within {
+  border-color: #5b86ff;
+  box-shadow: 0 0 0 3px rgba(91, 134, 255, 0.2);
+  background: #162036;
+}
+
+:root[data-theme="dark"] .contact-phone-input input:focus {
+  background: transparent;
+  box-shadow: none;
+}

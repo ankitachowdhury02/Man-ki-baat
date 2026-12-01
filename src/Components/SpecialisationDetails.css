@@ -398,3 +398,55 @@
     padding: 45px 22px;
   }
 }
+
+/* =========================================
+   DARK / NIGHT MODE
+   ========================================= */
+
+:root[data-theme="dark"] .detail-page,
+:root[data-theme="dark"] .detail-hero,
+:root[data-theme="dark"] .patient-experiences,
+:root[data-theme="dark"] .more-information-section {
+  background: #0b1120;
+  color: #e2e8f0;
+}
+
+:root[data-theme="dark"] .detail-back,
+:root[data-theme="dark"] .detail-bottom-link {
+  color: #7aa2ff;
+}
+
+:root[data-theme="dark"] .detail-back:hover,
+:root[data-theme="dark"] .detail-bottom-link:hover {
+  color: #34d399;
+}
+
+:root[data-theme="dark"] .detail-hero h1,
+:root[data-theme="dark"] .detail-content h2,
+:root[data-theme="dark"] .patient-experiences-inner h2,
+:root[data-theme="dark"] .more-information-content h2,
+:root[data-theme="dark"] .detail-not-found h1 {
+  color: #93b4ff;
+}
+
+:root[data-theme="dark"] .detail-hero > span,
+:root[data-theme="dark"] .detail-card p,
+:root[data-theme="dark"] .experience-review,
+:root[data-theme="dark"] .more-information-description,
+:root[data-theme="dark"] .detail-not-found p {
+  color: #cbd5e1;
+}
+
+:root[data-theme="dark"] .detail-card {
+  border-bottom-color: #1e293b;
+}
+
+:root[data-theme="dark"] .experience-card,
+:root[data-theme="dark"] .more-information-card {
+  background: #131c31;
+  border-color: #25334d;
+}
+
+:root[data-theme="dark"] .experience-name {
+  color: #f1f5f9;
+}
