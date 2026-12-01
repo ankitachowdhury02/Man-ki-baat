@@ -165,22 +165,17 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 7px;
 
-  min-height: 40px;
-  padding: 8px 14px;
+  width: 40px;
+  height: 40px;
+  padding: 0;
 
   background-color: var(--light-blue);
   color: var(--primary-blue);
 
   border: 1px solid #D2E1FA;
-  border-radius: 9999px;
+  border-radius: 50%;
 
-  font-size: 13px;
-  font-weight: 600;
-  letter-spacing: 0.2px;
-
-  white-space: nowrap;
   cursor: pointer;
   flex-shrink: 0;
 
@@ -193,13 +188,6 @@
   border-color: var(--primary-blue);
   transform: translateY(-1px);
   box-shadow: 0 4px 14px rgba(48, 85, 178, 0.15);
-}
-
-.theme-toggle-icon {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  line-height: 1;
 }
 
 .header-theme-toggle:focus-visible {
@@ -369,16 +357,6 @@
   .header-book-btn {
     padding-left: 18px;
     padding-right: 18px;
-  }
-
-  .header-theme-toggle {
-    width: 40px;
-    height: 40px;
-    padding: 0;
-  }
-
-  .theme-toggle-label {
-    display: none;
   }
 }
 
@@ -601,7 +579,6 @@
   .header-theme-toggle {
     width: 36px;
     height: 36px;
-    min-height: 36px;
   }
 
   .header-navigation {

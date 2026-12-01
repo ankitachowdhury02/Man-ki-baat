@@ -214,7 +214,19 @@ function Contact() {
               </div>
               <div>
                 <h3>Visit Us</h3>
-                <p>Kolkata, West Bengal, India</p>
+                <p>
+                  <a
+                    href="https://www.google.com/maps/search/?api=1&query=Dr.%20Paul%20Path%2C%20369%2C%20Prince%20Anwar%20Shah%20Road%2C%20Kolkata%20-%207000%20004"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Dr. Paul Path
+                    <br />
+                    369, Prince Anwar Shah Road,
+                    <br />
+                    Kolkata - 7000 004
+                  </a>
+                </p>
                 <p>
                   Exact appointment location can be confirmed with our team.
                 </p>
@@ -237,8 +249,8 @@ function Contact() {
               </div>
               <div>
                 <h3>Email Us</h3>
-                <a href="mailto:punamkri.kol@gmail.com">
-                  punamkri.kol@gmail.com
+                <a href="mailto:varunkumar.kol@gmail.com">
+                  varunkumar.kol@gmail.com
                 </a>
               </div>
             </div>

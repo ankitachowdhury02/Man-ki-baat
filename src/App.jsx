@@ -35,16 +35,13 @@ function Home() {
   );
 }
 
+function getTimeBasedTheme() {
+  const hour = new Date().getHours();
+  return hour >= 6 && hour < 18 ? "light" : "dark";
+}
+
 function App() {
-  const [theme, setTheme] = useState(() => {
-    try {
-      const saved = localStorage.getItem("mkb-theme");
-      if (saved === "dark" || saved === "light") return saved;
-    } catch {
-      // Ignore storage access errors
-    }
-    return "light";
-  });
+  const [theme, setTheme] = useState(getTimeBasedTheme);
 
   useEffect(() => {
     const root = document.documentElement;
@@ -52,11 +49,6 @@ function App() {
       root.setAttribute("data-theme", "dark");
     } else {
       root.removeAttribute("data-theme");
-    }
-    try {
-      localStorage.setItem("mkb-theme", theme);
-    } catch {
-      // Ignore storage access errors
     }
   }, [theme]);
 

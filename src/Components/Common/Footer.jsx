@@ -110,12 +110,22 @@ function Footer() {
 
           <p>
             <strong>Address</strong>
-            <span>32/5, Gariahat Road, Salimpur, Kolkata, West Bengal</span>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Dr.%20Paul%20Path%2C%20369%2C%20Prince%20Anwar%20Shah%20Road%2C%20Kolkata%20-%207000%20004"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Dr. Paul Path
+              <br />
+              369, Prince Anwar Shah Road,
+              <br />
+              Kolkata - 7000 004
+            </a>
           </p>
 
           <div className="footer-directions-actions">
             <a
-              href="https://www.google.com/maps/dir/?api=1&destination=Mental+Health+%26+Wellness+Centre+%28Counselor%29%2C+32%2F5%2C+Goriahat+Road%2C+Kolkata%2C+West+Bengal%2C+700033&destination_place_id=ChIJu5o2lDNxAjoRUFT6AR_MVQE"
+              href="https://www.google.com/maps/dir/?api=1&destination=Dr.%20Paul%20Path%2C%20369%2C%20Prince%20Anwar%20Shah%20Road%2C%20Kolkata%20-%207000%20004"
               target="_blank"
               rel="noopener noreferrer"
               className="footer-directions-btn"
@@ -140,7 +150,7 @@ function Footer() {
             </a>
 
             <a
-              href="https://www.google.com/maps/place/Mental+Health+%26+Wellness+Centre+(Counselor)/@22.505176,88.3674077,17z/data=!3m1!4b1!4m6!3m5!1s0x3a02713394369abb:0x155cc1f01fa5450!8m2!3d22.505176!4d88.3674077!16s%2Fg%2F11yvpwrfcc?entry=ttu&g_ep=EgoyMDI2MTAwNy4wIKXMDSoASAFQAw%3D%3D"
+              href="https://www.google.com/maps/search/?api=1&query=Dr.%20Paul%20Path%2C%20369%2C%20Prince%20Anwar%20Shah%20Road%2C%20Kolkata%20-%207000%20004"
               target="_blank"
               rel="noopener noreferrer"
               className="footer-view-map-btn"
@@ -156,7 +166,7 @@ function Footer() {
 
           <p>
             <strong>Email</strong>
-            <a href="mailto:punamkri.kol@gmail.com">punamkri.kol@gmail.com</a>
+            <a href="mailto:varunkumar.kol@gmail.com">varunkumar.kol@gmail.com</a>
           </p>
 
           <Link to="/contact" className="footer-contact-button">

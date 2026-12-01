@@ -117,7 +117,7 @@ function Reviews() {
 
         <div className="reviews-google-cta">
           <a
-            href="https://www.google.com/maps/place/Mental+Health+%26+Wellness+Centre+(Counselor)/@22.505176,88.3674077,17z/data=!3m1!4b1!4m6!3m5!1s0x3a02713394369abb:0x155cc1f01fa5450!8m2!3d22.505176!4d88.3674077!16s%2Fg%2F11yvpwrfcc?entry=ttu&g_ep=EgoyMDI2MTAwNy4wIKXMDSoASAFQAw%3D%3D"
+            href="https://www.google.com/maps/search/?api=1&query=Dr.%20Paul%20Path%2C%20369%2C%20Prince%20Anwar%20Shah%20Road%2C%20Kolkata%20-%207000%20004"
             target="_blank"
             rel="noopener noreferrer"
             className="reviews-google-btn"

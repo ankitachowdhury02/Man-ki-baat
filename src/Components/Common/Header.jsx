@@ -174,13 +174,8 @@ import logo from "../../assets/logo.jpeg";
                 aria-pressed={isDark}
                 title={isDark ? "Switch to Light Mode" : "Switch to Night / Dark Mode"}
               >
-                  <span className="theme-toggle-icon" aria-hidden="true">
-                    {isDark ? <Sun size={17} strokeWidth={2.2} /> : <Moon size={17} strokeWidth={2.2} />}
-                  </span>
-                    <span className="theme-toggle-label">
-                      {isDark ? "Light" : "Night"}
-                    </span>
-                  </button>
+                {isDark ? <Sun size={18} strokeWidth={2.2} aria-hidden="true" /> : <Moon size={18} strokeWidth={2.2} aria-hidden="true" />}
+              </button>
 
                   {/* Mobile Menu Toggle */}
           <button
