@@ -115,7 +115,7 @@ function Footer() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              Dr. Paul Path
+              Dr. Punam Kumari
               <br />
               369, Prince Anwar Shah Road,
               <br />

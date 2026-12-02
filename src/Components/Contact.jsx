@@ -1,8 +1,7 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import {
   Clock3,
   MapPin,
-  Phone,
   Mail,
   Globe,
   MessageCircle,
@@ -230,16 +229,6 @@ function Contact() {
                 <p>
                   Exact appointment location can be confirmed with our team.
                 </p>
-              </div>
-            </div>
-
-            <div className="contact-info-item">
-              <div className="contact-info-icon">
-                <Phone size={21} strokeWidth={1.8} />
-              </div>
-              <div>
-                <h3>Call Us</h3>
-                <a href="tel:+919330701250">+91 9330701250</a>
               </div>
             </div>
 
