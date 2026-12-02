@@ -2,7 +2,6 @@
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import {
-  Phone,
   Calendar,
   Menu,
   X,
@@ -12,6 +11,21 @@ import {
 
 import "./Header.css";
 import logo from "../../assets/logo.jpeg";
+
+function WhatsAppIcon() {
+  return (
+    <svg
+      className="header-whatsapp-icon"
+      viewBox="0 0 32 32"
+      width="21"
+      height="21"
+      fill="currentColor"
+      aria-hidden="true"
+    >
+      <path d="M16.004 2.667C8.64 2.667 2.667 8.64 2.667 16c0 2.352.616 4.648 1.787 6.672L2.56 29.333l6.827-1.792A13.28 13.28 0 0 0 16.004 29.333c7.36 0 13.333-5.973 13.333-13.333S23.364 2.667 16.004 2.667Zm0 24.426a11.04 11.04 0 0 1-5.632-1.541l-.405-.24-4.053 1.061 1.083-3.952-.267-.416A11.024 11.024 0 0 1 4.907 16c0-6.123 4.976-11.093 11.097-11.093 6.12 0 11.093 4.97 11.093 11.093 0 6.123-4.973 11.093-11.093 11.093Zm6.085-8.309c-.333-.165-1.973-.976-2.28-1.088-.304-.112-.528-.165-.749.165-.224.336-.864 1.088-1.059 1.312-.195.224-.389.251-.723.085-.333-.165-1.408-.52-2.683-1.659-.992-.885-1.661-1.979-1.856-2.315-.195-.333-.021-.515.147-.68.149-.149.333-.389.501-.584.165-.195.221-.333.333-.557.112-.224.056-.419-.027-.584-.085-.165-.749-1.808-1.027-2.475-.272-.651-.547-.563-.749-.573-.195-.011-.419-.011-.64-.011-.224 0-.587.083-.893.419-.307.333-1.171 1.144-1.171 2.792 0 1.645 1.197 3.237 1.365 3.461.165.224 2.357 3.6 5.712 5.048.797.344 1.421.549 1.907.704.8.253 1.528.219 2.104.133.643-.096 1.973-.805 2.251-1.584.28-.779.28-1.445.195-1.584-.083-.139-.307-.221-.64-.389Z" />
+    </svg>
+  );
+}
 
   function Header({ phoneNumber = "+91 9330701250", theme = "light", onToggleTheme }) {
     const [menuOpen, setMenuOpen] = useState(false);
@@ -49,8 +63,12 @@ import logo from "../../assets/logo.jpeg";
       return location.pathname === href;
     };
 
-    const formattedPhone = phoneNumber.replace(/[^\d+]/g, "");
-    const telephoneLink = `tel:${phoneNumber.replace(/\D/g, "")}`;
+    const whatsappNumber = phoneNumber.replace(/\D/g, "");
+    const whatsappMessage =
+      "Hello, I would like to know more about your counselling services.";
+    const whatsappLink = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(
+      whatsappMessage,
+    )}`;
 
     return (
       <header className="site-header">
@@ -108,21 +126,15 @@ import logo from "../../assets/logo.jpeg";
             {/* Mobile Actions */}
             <div className="mobile-header-actions">
               <a
-                href={telephoneLink}
-                className="header-call-btn"
+                href={whatsappLink}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="header-whatsapp-btn"
+                aria-label="Chat on WhatsApp"
+                title="Chat on WhatsApp"
                 onClick={closeMenu}
               >
-                <span className="call-icon-circle">
-                  <Phone size={15} strokeWidth={2.2} />
-                </span>
-
-                <span className="call-label">
-                  CALL US NOW
-                </span>
-
-                <span className="call-number">
-                  {formattedPhone}
-                </span>
+                <WhatsAppIcon />
               </a>
 
               <Link
@@ -140,21 +152,14 @@ import logo from "../../assets/logo.jpeg";
         <div className="header-right-controls">
               <div className="header-desktop-actions">
                 <a
-                  href={telephoneLink}
-                  className="header-call-btn"
-                  aria-label={`Call ${phoneNumber}`}
+                  href={whatsappLink}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="header-whatsapp-btn"
+                  aria-label="Chat on WhatsApp"
+                  title="Chat on WhatsApp"
                 >
-                  <span className="call-icon-circle">
-                    <Phone size={15} strokeWidth={2.2} />
-                  </span>
-
-                  <span className="call-label">
-                    CALL US NOW
-                  </span>
-
-                  <span className="call-number">
-                    {formattedPhone}
-                  </span>
+                  <WhatsAppIcon />
                 </a>
 
                 <Link

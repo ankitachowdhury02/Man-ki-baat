@@ -500,14 +500,6 @@ function Contact() {
           </form>
         </div>
       </section>
-
-      <a
-        className="contact-floating-call"
-        href="tel:+919330701250"
-        aria-label="Call Man Ki Baat"
-      >
-        <Phone size={22} />
-      </a>
     </main>
   );
 }

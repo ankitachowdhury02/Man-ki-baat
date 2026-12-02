@@ -197,65 +197,40 @@
 
 
 
-.header-call-btn {
+.header-whatsapp-btn {
   display: inline-flex;
   align-items: center;
-  gap: 9px;
+  justify-content: center;
 
-  background-color: var(--light-blue);
-  border: 1px solid #D2E1FA;
-  border-radius: 9999px;
+  width: 40px;
+  height: 40px;
+  padding: 0;
 
-  padding: 5px 16px 5px 6px;
+  background-color: #25D366;
+  color: #ffffff;
+
+  border: 1px solid #25D366;
+  border-radius: 50%;
 
   text-decoration: none;
   cursor: pointer;
-  white-space: nowrap;
-
-  transition: all 0.25s ease;
-
-  box-shadow: 0 2px 8px rgba(48, 85, 178, 0.08);
-}
-
-.header-call-btn:hover {
-  background-color: #E3EDFE;
-  border-color: var(--primary-blue);
-
-  transform: translateY(-1px);
-
-  box-shadow: 0 4px 14px rgba(48, 85, 178, 0.15);
-}
-
-.call-icon-circle {
-  width: 30px;
-  height: 30px;
-
-  border-radius: 50%;
-
-  background-color: var(--primary-blue);
-  color: var(--white);
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
   flex-shrink: 0;
 
-  box-shadow: 0 2px 6px rgba(48, 85, 178, 0.25);
+  transition: all 0.25s ease;
+  box-shadow: 0 4px 14px rgba(37, 211, 102, 0.28);
 }
 
-.call-label {
-  color: var(--secondary-gray);
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 0.8px;
-  text-transform: uppercase;
+.header-whatsapp-btn:hover {
+  background-color: #1EBE5B;
+  border-color: #1EBE5B;
+  color: #ffffff;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(37, 211, 102, 0.38);
 }
 
-.call-number {
-  color: var(--dark-slate);
-  font-size: 13.5px;
-  font-weight: 700;
-  letter-spacing: 0.2px;
+.header-whatsapp-icon {
+  display: block;
+  flex-shrink: 0;
 }
 
 /* Book Button */
@@ -328,7 +303,7 @@
 
 .mobile-menu-toggle:focus-visible,
 .header-book-btn:focus-visible,
-.header-call-btn:focus-visible,
+.header-whatsapp-btn:focus-visible,
 .header-nav-link:focus-visible {
   outline: 2px solid var(--primary-blue);
   outline-offset: 3px;
@@ -348,10 +323,6 @@
 
   .header-nav-link {
     font-size: 13.5px;
-  }
-
-  .call-label {
-    display: none;
   }
 
   .header-book-btn {
@@ -433,7 +404,7 @@
     display: none;
   }
 
-  /* Mobile Call & Book Buttons */
+  /* Mobile WhatsApp & Book Buttons */
 
   .mobile-header-actions {
     display: flex;
@@ -444,24 +415,15 @@
     padding-top: 8px;
   }
 
-  .mobile-header-actions .header-call-btn {
+  .mobile-header-actions .header-whatsapp-btn {
     display: flex;
     justify-content: center;
     align-items: center;
 
     width: 100%;
-    min-height: 48px;
-
-    padding: 9px 16px;
-    white-space: normal;
-  }
-
-  .mobile-header-actions .call-label {
-    display: inline;
-  }
-
-  .mobile-header-actions .call-number {
-    font-size: 13px;
+    min-height: 46px;
+    height: 46px;
+    border-radius: 9999px;
   }
 
   .mobile-header-actions .header-book-btn {
@@ -526,22 +488,10 @@
     padding: 11px 10px;
   }
 
-  .mobile-header-actions .header-call-btn {
-    gap: 7px;
-    padding: 9px 10px;
-  }
-
-  .mobile-header-actions .call-label {
-    font-size: 9px;
-    letter-spacing: 0.4px;
-  }
-
-  .mobile-header-actions .call-number {
-    font-size: 12px;
-  }
-
+  .mobile-header-actions .header-whatsapp-btn,
   .mobile-header-actions .header-book-btn {
     min-height: 44px;
+    height: 44px;
   }
 }
 
@@ -607,7 +557,7 @@
   .site-header,
   .header-nav-link,
   .header-nav-link::after,
-  .header-call-btn,
+  .header-whatsapp-btn,
   .header-book-btn,
   .header-theme-toggle,
   .mobile-menu-toggle {
@@ -656,24 +606,17 @@
   background-color: #7aa2ff;
 }
 
-:root[data-theme="dark"] .header-call-btn {
-  background-color: #162238;
-  border-color: #283b5e;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+:root[data-theme="dark"] .header-whatsapp-btn {
+  background-color: #25D366;
+  border-color: #25D366;
+  color: #ffffff;
+  box-shadow: 0 4px 14px rgba(37, 211, 102, 0.25);
 }
 
-:root[data-theme="dark"] .header-call-btn:hover {
-  background-color: #1d2d4a;
-  border-color: #5b86ff;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
-}
-
-:root[data-theme="dark"] .call-label {
-  color: #94a3b8;
-}
-
-:root[data-theme="dark"] .call-number {
-  color: #f1f5f9;
+:root[data-theme="dark"] .header-whatsapp-btn:hover {
+  background-color: #1EBE5B;
+  border-color: #1EBE5B;
+  box-shadow: 0 6px 18px rgba(37, 211, 102, 0.35);
 }
 
 :root[data-theme="dark"] .header-theme-toggle {

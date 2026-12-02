@@ -217,73 +217,6 @@
 }
 
 /* =========================================
-   FLOATING CONTACT BUTTONS
-   ========================================= */
-
-.hero-contact-buttons {
-  position: fixed;
-  right: 24px;
-  bottom: 28px;
-  z-index: 9999;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-
-.hero-whatsapp,
-.hero-phone {
-  width: 50px;
-  height: 50px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border: none;
-  border-radius: 50%;
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
-  transition:
-    transform 0.25s cubic-bezier(0.16, 1, 0.3, 1),
-    box-shadow 0.25s ease;
-  cursor: pointer;
-}
-
-.hero-whatsapp {
-  background: var(--accent-green);
-  box-shadow: 0 6px 20px rgba(32, 168, 120, 0.4);
-}
-
-.hero-phone {
-  background: var(--primary-blue);
-  box-shadow: 0 6px 20px rgba(48, 85, 178, 0.4);
-}
-
-.hero-whatsapp svg,
-.hero-phone svg {
-  width: 23px;
-  height: 23px;
-  fill: none;
-  stroke: #ffffff;
-  stroke-width: 2;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-.hero-whatsapp:hover {
-  transform: translateY(-3px) scale(1.06);
-  box-shadow: 0 10px 25px rgba(32, 168, 120, 0.55);
-}
-
-.hero-phone:hover {
-  transform: translateY(-3px) scale(1.06);
-  box-shadow: 0 10px 25px rgba(48, 85, 178, 0.55);
-}
-
-.hero-whatsapp:focus-visible,
-.hero-phone:focus-visible {
-  outline: 3px solid #ffffff;
-  outline-offset: 3px;
-}
-
-/* =========================================
    HERO CONTENT ANIMATION
    ========================================= */
 
@@ -339,17 +272,6 @@
 
   .hero-description {
     max-width: 580px;
-  }
-
-  .hero-contact-buttons {
-    right: 16px;
-    bottom: 20px;
-  }
-
-  .hero-whatsapp,
-  .hero-phone {
-    width: 46px;
-    height: 46px;
   }
 }
 
@@ -438,24 +360,6 @@
   .hero-dot.active-dot {
     width: 23px;
   }
-
-  .hero-contact-buttons {
-    right: 12px;
-    bottom: 16px;
-    gap: 9px;
-  }
-
-  .hero-whatsapp,
-  .hero-phone {
-    width: 42px;
-    height: 42px;
-  }
-
-  .hero-whatsapp svg,
-  .hero-phone svg {
-    width: 20px;
-    height: 20px;
-  }
 }
 
 /* =========================================
@@ -490,11 +394,6 @@
   .hero-description {
     font-size: 12.5px;
   }
-
-  .hero-contact-buttons {
-    right: 10px;
-    bottom: 14px;
-  }
 }
 
 /* =========================================
@@ -505,9 +404,7 @@
 
   .hero-slide,
   .hero-content-wrap,
-  .hero-dot,
-  .hero-whatsapp,
-  .hero-phone {
+  .hero-dot {
     animation: none !important;
     transition: none !important;
   }

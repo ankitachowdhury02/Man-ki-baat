@@ -461,44 +461,6 @@
   text-align: center;
 }
 
-/* Floating Call Button */
-
-.contact-floating-call {
-  position: fixed;
-  right: 26px;
-  bottom: 26px;
-  z-index: 900;
-
-  width: 56px;
-  height: 56px;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  color: #ffffff;
-  background: var(--contact-green);
-
-  border-radius: 50%;
-  box-shadow: 0 5px 18px rgba(32, 168, 120, 0.25);
-
-  text-decoration: none;
-
-  transition:
-    background-color 0.2s ease,
-    transform 0.2s ease;
-}
-
-.contact-floating-call:hover {
-  background: var(--contact-green-hover);
-  transform: translateY(-3px);
-}
-
-.contact-floating-call:focus-visible {
-  outline: 3px solid var(--contact-blue);
-  outline-offset: 3px;
-}
-
 /* Tablet*/
 
 @media (max-width: 1024px) {
@@ -564,13 +526,6 @@
 
   .contact-form-heading h2 {
     font-size: 29px;
-  }
-
-  .contact-floating-call {
-    right: 18px;
-    bottom: 18px;
-    width: 52px;
-    height: 52px;
   }
 }
 
@@ -674,13 +629,6 @@
 
   .contact-form-disclaimer {
     font-size: 11px;
-  }
-
-  .contact-floating-call {
-    right: 14px;
-    bottom: 14px;
-    width: 48px;
-    height: 48px;
   }
 }
 
